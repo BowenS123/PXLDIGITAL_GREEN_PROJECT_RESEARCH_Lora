@@ -1,6 +1,6 @@
 # PXLDIGITAL_GREEN_PROJECT_RESEARCH
 
-## Abstract [Milan]
+## Abstract
 Dit project richt zich op het ontwikkelen van een communicatiesysteem op basis van LoRa E220-900T22D-modules, waarbij een microcontroller (ESP32,...) als zender en een Raspberry Pi 5 als ontvanger. Naast de configuratie en integratie van de LoRa-modules worden ook een NEO-6M GPS-ontvanger, DS18B20 temperatuursensor en een LDR toegepast.
 
 De LoRa-communicatie is opgezet via UART met een baudrate van 9600 bps, waarbij M0 en M1 IO worden gebruikt om de E220-900T22D-module te kunnen configureren en gebruiken om data te verzenden en ontvangen. Met een 15 cm LoRa-gluestickantenne werd tijdens een veldtest een betrouwbaar maximaal bereik van 1,1 km gerealiseerd. Bij de configuratie wordt onder andere adressen, frequentiekanaal (868 MHz) en de transmissiemodus ingesteld.
@@ -9,10 +9,10 @@ Voor het eindproduct zijn alle componenten geïntegreerd in een behuizing. De ve
 
 Het eindresultaat is een volledig functioneel prototype dat stabiele LoRa-communicatie, GPS-locatiebepaling, lichtintensiteit- en temperatuurmetingen combineert om te tonen in een dashboard en LCD dat met verdere iteraties online beschikbaar kan worden gemaakt,... .
 
-## Situering [Milan]
+## Situering
 Dit project is voor het verkennen van goedkope draadloze IoT-communicatie, waarbij long-range datatransmissie centraal staat. LoRa-technologie wordt gebruikt om sensorwaarden over afstanden groter dan 1 km betrouwbaar door te sturen.
 
-## Doelstellingen [Milan]
+## Doelstellingen
 Het doel van deze opdracht is het realiseren van een werkend long-range communicatiesysteem met LoRa-technologie. In de beginfase worden de benodigde componenten (LoRa-modules, zender, ontvanger, sensoren, antenne, ...) gekozen.
 
 De opdracht richt zich op:
@@ -23,12 +23,11 @@ De opdracht richt zich op:
 
 Het uiteindelijke doel is een stabiel en volledig functioneel communicatiesysteem dat langeafstandsdata kan verzenden en ontvangen.
 
-## Gebruikte technologie [Milan]
-
+## Gebruikte technologie
 - **LoRa (Long Range)**: draadloze communicatietechnologie voor lage datasnelheden over grote afstanden.   
 - **UART / I2C / OneWire**: communicatiestandaarden voor respectievelijk LoRa, LCD en temperatuursensor.
-## Hardwaretools gebruikt ter ondersteuning [Milan]
 
+## Hardwaretools gebruikt ter ondersteuning
 - **Ebyte E220-900T22D**: LoRa-transceivermodule gebaseerd op de LLCC68-chip.
 - **ESP32**: microcontroller als verzender, met meerdere UART-poorten en laag energieverbruik.
 - **Raspberry Pi 5**: single-board computer als ontvanger en data-verwerker.
@@ -37,6 +36,7 @@ Het uiteindelijke doel is een stabiel en volledig functioneel communicatiesystee
 - **DS18B20 Temperatuursensor**: digitale temperatuursensor voor externe omgevingstemperatuur.
 - **Gaatjesprint, kabels, soldeerstation en behuizing** : voor het bouwen van prototypes.
 - **Multimeter** om correcte verbinding, kortsluitingen, ...  te meten
+
 ## Softwaretools gebruikt ter ondersteuning
 
 - **Visual Studio (PlatformIO) / Arduino IDE**: programmeren en uploaden van ESP32-code.
@@ -44,8 +44,7 @@ Het uiteindelijke doel is een stabiel en volledig functioneel communicatiesystee
 - **Serial Monitor**: debuggen van UART-communicatie.
 - **Ebyte Configuration Tool**: controleren en configureren van LoRa-modules.
 
-## Uitwerking opdracht [Milan]
-
+## Uitwerking opdracht
 De uitwerking van deze opdracht omvat **vijf kernonderdelen**. Eerst werd de **LoRa E220-900T22D-module** onderzocht om de **configuratie en transmissie** te kunnen gebruiken. Vervolgens werd een verzenderopstelling gebouwd waarin verschillende **sensoren** gekoppeld zijn aan een ESP32-module. Ook werd een ontvangeropstelling ontwikkeld uitgerust met een **LCD-scherm**, **dashboard**, **ON/OFF-knop** binnen Node-RED met een **automatische opstartconfiguratie** .
 
 Daarna worden de **verzenders gesoldeerd** op **gaatjesprints** en voorzien van een **passende behuizing** met **batterijvoeding**. Ook de **ontvanger** wordt in een **behuizing** geplaatst en **aangesloten op netstroom**, zodat een **volledig afgewerkt systeem** ontstaat.
@@ -64,7 +63,6 @@ Daarna worden de **verzenders gesoldeerd** op **gaatjesprints** en voorzien van 
 | GND          | GND                               |
 
 ## 1. Zender (ESP32/...)
-
 #### Referentie componenten
 - [Ebyte LoRa E220 Device – Specificaties en Basisgebruik](https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/)
 - [U-Blox NEO 6m datasheet](https://content.u-blox.com/sites/default/files/products/documents/NEO-6_DataSheet_%28GPS.G6-HW-09005%29.pdf)
