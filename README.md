@@ -1,4 +1,12 @@
-# PXLDIGITAL_GREEN_PROJECT_RESEARCH
+# LoRa-weerstation – ESP32 → Raspberry Pi 5
+
+Een draadloos sensorsysteem op basis van **LoRa**: een ESP32-sensorbox meet **GPS-locatie, temperatuur en licht** en stuurt die via LoRa (868 MHz) naar een **Raspberry Pi 5**, die alles toont op een **Node-RED-dashboard**. In een veldtest werd een bereik van **1,1 km** gehaald.
+
+![Node-RED-flow](Afbeeldingen/NodeRedFlow.jpg)
+
+**Technologie:** ESP32 · Ebyte E220-900T22D · Raspberry Pi 5 · Node-RED · NEO-6M GPS · DS18B20 · LDR
+
+*Project voor PXL Digital Green Project (onderzoek).*
 
 ## Abstract
 Dit project richt zich op het ontwikkelen van een communicatiesysteem op basis van LoRa E220-900T22D-modules, waarbij een microcontroller (ESP32,...) als zender en een Raspberry Pi 5 als ontvanger. Naast de configuratie en integratie van de LoRa-modules worden ook een NEO-6M GPS-ontvanger, DS18B20 temperatuursensor en een LDR toegepast.
